@@ -12,7 +12,7 @@
 |---|---|
 | ماك M1 / M2 / M3 / M4 (Apple Silicon) | [**AS-Remote-mac.zip**](https://github.com/ahmedsartist-ux/AS-Remote/releases/latest/download/AS-Remote-mac.zip) |
 
-الإصدار الحالي: **2.1.0** — macOS 13 أو أحدث. اللينكات دي دايمًا بتجيب أحدث نسخة.
+الإصدار الحالي: **2.2.0** — macOS 13 أو أحدث. اللينكات دي دايمًا بتجيب أحدث نسخة.
 
 💡 **الأسهل:** ثبّته من [**AS Store**](https://ahmedsartist-ux.github.io): بيختار النسخة المناسبة لجهازك ويحدّث برامجك لوحده.
 
